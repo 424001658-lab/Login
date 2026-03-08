@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in · welcome back</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>welcome back</h1>
+        <div class="greeting">sign in to your account</div>
+
+        <div class="field">
+            <div class="label-row">
+                <label>email or username</label>
+                <span>example</span>
+            </div>
+            <div class="input-wrapper">
+                <span>📧</span>
+                <input type="text" placeholder="e.g. jazy@example.com" value="jazy@example.com">
+            </div>
+            <div class="hint">use your work email</div>
+        </div>
+
+        <div class="field">
+            <label>password</label>
+            <div class="input-wrapper">
+                <span>🔐</span>
+                <input type="password" placeholder="··········" value="secret">
+            </div>
+        </div>
+
+        <div class="row">
+            <label class="checkbox">
+                <input type="checkbox" checked> keep me logged in
+            </label>
+            <a href="#" class="forgot">forgot password?</a>
+        </div>
+
+        <button class="btn">log in</button>
+
+        <div class="join">
+            <span>don't have an account?</span> <a href="#">join now</a>
+        </div>
+
+        <div class="responsive-tag">
+            <span>↗</span> responsive — shrink / expand me <span>↙</span>
+        </div>
+    </div>
+
+    <script>
+        const input = document.querySelector('input[type="text"]');
+        input?.addEventListener('focus', () => {
+            if (input.value === 'jazy@example.com') input.value = '';
+        });
+        input?.addEventListener('blur', () => {
+            if (input.value === '') input.value = 'jazy@example.com';
+        });
+    </script>
+</body>
+</html>
+
